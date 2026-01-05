@@ -1,0 +1,221 @@
+/* ================= PAGE TITLE ================= */
+.page-header {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.page-header h1 {
+    font-size: 40px;
+    color: #d1d9ff;
+}
+
+.page-header p {
+    margin-top: 10px;
+    color: #aaa;
+}
+
+/* ================= FILTER ================= */
+.filter-section {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.filter-section select {
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 2px solid #5672ff;
+    background: #1a1a2e;
+    color: #fff;
+    margin: 0 10px;
+}
+
+/* ================= INSTRUCTOR PHOTO ================= */
+.instructor-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+    border: 3px solid #5672ff;
+    box-shadow: 0 0 15px rgba(86,114,255,0.35);
+}
+
+/* ================= INSTRUCTOR GRID ================= */
+.card-container {
+    width: 90%;
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+/* ================= INSTRUCTOR CARD ================= */
+.instructor-card {
+    background: #1a1a2e;
+    padding: 30px;
+    border-radius: 15px;
+    animation: fadeIn 0.3s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.instructor-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.instructor-card h3 {
+    color: #5672ff;
+    margin-bottom: 10px;
+}
+
+.instructor-card p {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #e5e9f2;
+}
+
+/* ================= SUBJECT TAG ================= */
+.subject-tag {
+    display: inline-block;
+    margin-top: 12px;
+    margin-right: 6px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    background: #0f3460;
+    border: 1px solid #5672ff;
+    color: #fff;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1000px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* ===============================
+   MOBILE RESPONSIVE (GLOBAL)
+================================ */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    /* Containers */
+    .container,
+    .main-container,
+    .content {
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* Buttons */
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    /* Inputs */
+    input, select, textarea {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    /* Images */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+@media (max-width: 768px) {
+
+    .instructor-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .instructor-card {
+        width: 100%;
+        text-align: center;
+    }
+}
+/* ===============================
+   MOBILE OPTIMIZATION (FINAL)
+================================ */
+@media (max-width: 768px) {
+
+    /* ===== GENERAL ===== */
+    body {
+        font-size: 14px;
+    }
+
+    /* ===== PAGE HEADER ===== */
+    .page-header {
+        margin-top: 50px;
+        padding: 0 15px;
+    }
+
+    .page-header h1 {
+        font-size: 26px;
+        line-height: 1.2;
+    }
+
+    .page-header p {
+        font-size: 14px;
+    }
+
+    /* ===== FILTER SECTION ===== */
+    .filter-section {
+        padding: 0 15px;
+    }
+
+    .filter-section select {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    /* ===== INSTRUCTOR GRID (FIXED CLASS) ===== */
+    .card-container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    /* ===== INSTRUCTOR CARD ===== */
+    .instructor-card {
+        width: 100%;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .instructor-card h3 {
+        font-size: 18px;
+    }
+
+    .instructor-card p {
+        font-size: 13px;
+    }
+
+    /* ===== INSTRUCTOR PHOTO ===== */
+    .instructor-photo {
+        width: 70px;
+        height: 70px;
+    }
+
+    /* ===== SUBJECT TAGS ===== */
+    .subject-tag {
+        font-size: 11px;
+        margin: 6px 4px;
+    }
+}
